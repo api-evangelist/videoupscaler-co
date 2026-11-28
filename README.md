@@ -1,4 +1,4 @@
-# videoupscaler-co
+# VideoUpscaler
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-videoupscaler-co is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://videoupscaler.co/
+VideoUpscaler provides an AI-powered video enhancement platform that upscales blurry clips to sharp 1080p, 2K or 4K resolution online. Users can try the service with free credits without installing any software, making high‑quality video upscaling accessible and fast.
+
+**Areas:** AI · video · upscaling · online · media
+
+## VideoUpscaler on APIs.io
+
+Everything profiled for VideoUpscaler is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/videoupscaler-co/](https://apis.io/providers/videoupscaler-co/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [VideoUpscaler Account API](https://apis.io/apis/videoupscaler-co/videoupscaler-co-account-api/) — The Account API from VideoUpscaler — 1 operation(s) for account.
+- [VideoUpscaler Tasks API](https://apis.io/apis/videoupscaler-co/videoupscaler-co-tasks-api/) — The Tasks API from VideoUpscaler — 2 operation(s) for tasks.
+- [VideoUpscaler Uploads API](https://apis.io/apis/videoupscaler-co/videoupscaler-co-uploads-api/) — The Uploads API from VideoUpscaler — 1 operation(s) for uploads.
+- [VideoUpscaler Upscale API](https://apis.io/apis/videoupscaler-co/videoupscaler-co-upscale-api/) — The Upscale API from VideoUpscaler — 1 operation(s) for upscale.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VideoUpscaler Agentic Access](https://apis.io/agentic-access/videoupscaler-co/videoupscaler-co-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-account/)
+- [CreateUploadRequest](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-create-upload-request/)
+- [CreateUpscaleRequest](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-create-upscale-request/)
+- [Task](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-task/)
+- [TaskList](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-task-list/)
+- [UploadTarget](https://apis.io/schemas/videoupscaler-co/videoupscaler-co-upload-target/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VideoUpscaler API Rules](https://apis.io/rules/videoupscaler-co/videoupscaler-co-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VideoUpscaler Authentication](https://apis.io/security/videoupscaler-co/videoupscaler-co-authentication/)
+- [VideoUpscaler Domain Security](https://apis.io/security/videoupscaler-co/videoupscaler-co-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VideoUpscaler Plans Pricing](https://apis.io/plans/videoupscaler-co/videoupscaler-co-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [VideoUpscaler Rate Limits](https://apis.io/rate-limits/videoupscaler-co/videoupscaler-co-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://videoupscaler.co/)
+- [Documentation](https://videoupscaler.co/docs)
+- [Pricing](https://videoupscaler.co/pricing)
+- [Blog](https://videoupscaler.co/blog)
+- [Terms of service](https://videoupscaler.co/terms-of-service)
+- [Privacy policy](https://videoupscaler.co/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 51.9** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 51.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 18.9 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 60.0 |
+
+**Agent readiness 42.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/videoupscaler-co/](https://apis.io/providers/videoupscaler-co/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VideoUpscaler: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/videoupscaler-co/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
